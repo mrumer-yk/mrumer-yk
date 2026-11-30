@@ -17,7 +17,7 @@ My background in Electronics and Communication Engineering helps me connect soft
 
 | Project | What to explore |
 | --- | --- |
-| **[RTL Canvas](https://github.com/mrumer-yk/rtl-canvas)** | Interactive Verilog/SystemVerilog schematic explorer using FastAPI, pyslang, React and TypeScript. Start here for my semiconductor tooling work. AI editing and verification agents are roadmap items. |
+| **[GitHub Issue Investigation Agent](https://github.com/mrumer-yk/github-issue-investigation-agent)** | FastAPI and LangGraph workflow that turns a bug report into source references and hypotheses for human review. PostgreSQL stores the reports. |
 | **[Research Agent](https://github.com/mrumer-yk/research_agent)** | My research-agent project and approach to organizing AI research workflows. |
 | **[Idea Analyser](https://github.com/mrumer-yk/idea_analyser)** | An AI application for exploring and evaluating ideas. |
 | **[LocalBite / Foodfluence Agents](https://github.com/mrumer-yk/foodfluence_agentic_stack_demo)** | An agentic application demo. Explore the repository for its architecture and current scope. |
