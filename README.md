@@ -20,7 +20,7 @@ My background in Electronics and Communication Engineering helps me connect soft
 | **[GitHub Issue Investigation Agent](https://github.com/mrumer-yk/github-issue-investigation-agent)** | FastAPI and LangGraph workflow that turns a bug report into source references and hypotheses for human review. PostgreSQL stores the reports. |
 | **[Research Agent](https://github.com/mrumer-yk/research_agent)** | My research-agent project and approach to organizing AI research workflows. |
 | **[Idea Analyser](https://github.com/mrumer-yk/idea_analyser)** | An AI application for exploring and evaluating ideas. |
-| **[LocalBite / Foodfluence Agents](https://github.com/mrumer-yk/foodfluence_agentic_stack_demo)** | An agentic application demo. Explore the repository for its architecture and current scope. |
+| **[Creative Marketing Agent](https://github.com/mrumer-yk/creative_market_agent)** | Python, Streamlit and Gemini workflow that turns a product brief into campaign ideas, scripts and social captions for a Saudi audience. |
 | **[RISC-V Core](https://github.com/mrumer-yk/RISCV_OPENSOURCE)** | My Verilog hardware project, complementing my AI and backend work. |
 
 Each repository documents its own setup and scope; demos and planned features should be read in that context.
